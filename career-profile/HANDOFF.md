@@ -1,5 +1,7 @@
 # Resume this work
 
+General CV update, 2026-11-28. Perago Information Systems tenure is presented as three years, rounded from September 2022–July 2025. The polished general full-stack CV is in master_resume.md; the primary positioning is Node.js/Express.js/NestJS with React and Angular. The five-plus-year Java/Spring Boot experience remains clearly separated as hands-on university and independent work.
+
 Website synchronization, 2026-11-24. Minalu deployed the updated Angular site to Firebase Hosting. Browser checks on the live site verified four flagship projects on the homepage, all seven selected projects in order on the portfolio page, and the corrected employment history. Project filtering, images, detail pages, the legacy Kello link, and the mobile layout also passed.
 
 Perago employment correction, 2026-11-24. Minalu worked as an Angular Developer from September 2022 through July 2025 and began the role while studying software engineering at Arba Minch University.

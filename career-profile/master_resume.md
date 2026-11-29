@@ -1,59 +1,54 @@
 # Minalu Mesele Mengesha
 
-**Full Stack Developer | Node.js, Express.js, NestJS | React & Angular**
+**Full-Stack Developer | Node.js, Express.js, NestJS | React & Angular**
 
-Addis Ababa, Ethiopia | minaluemesele@gmail.com
-[GitHub](https://github.com/mina-lue) | [Portfolio](https://minalu.web.app)
+Addis Ababa, Ethiopia · minaluemesele@gmail.com
+[GitHub](https://github.com/mina-lue) · [Portfolio](https://minalu.web.app)
 
-## Professional summary
+## Professional Profile
 
-Full stack developer focused on Node.js, Express.js, and NestJS for backend development and React and Angular for web applications. Builds mobile applications with React Native. Experience spans logistics, procurement, education, commerce, and inventory systems, with hands-on Docker and Git-based collaboration and Linux fundamentals. Brings substantial supporting experience in Java, Spring Boot, and Kotlin. Published the Timo mobile app on Google Play, reaching 300+ installs in under three months.
+Full-stack developer focused on Node.js backend development with Express.js and NestJS, and web application development with React and Angular. Brings three years of professional Angular development experience at Perago Information Systems (September 2022–July 2025), followed by full-stack development of logistics applications at Garri Software Solutions using React, Redux, and Express.js. Also builds mobile applications with React Native and has substantial supporting experience with Java, Spring Boot, and Kotlin. Published the Timo mobile app on Google Play, reaching 300+ installs in under three months (user-reported).
 
-## Experience
+## Professional Experience
 
-Java and Spring Boot: more than five years of hands-on development, starting in the second year of university and including university and independent projects. This duration is separate from the employment history below.
+### Full Stack Developer · Garri Software Solutions
+**Addis Ababa, Ethiopia | December 2025–Present**
 
-### Garri Software Solutions — Full Stack Developer
-Addis Ababa | December 2025–Present
+- Contribute to and manage more than three transport and logistics applications built with React, Redux, and Express.js.
+- Maintain and redesign workflows spanning operations, dispatch, finance, documents, and reporting.
+- Contribute to Garri Asset Management, an asset management application built with Next.js.
 
-- Contributed to and managed more than three transport and logistics applications using React, Redux, and Express.js.
-- Maintained and redesigned transportation workflows across operations, dispatch, finance, documents, and reporting.
-- Contributed to Garri Asset Management, built with Next.js.
+### Angular Developer · Perago Information Systems
+**Addis Ababa, Ethiopia | September 2022–July 2025 · 3 years**
 
-### Perago Information Systems — Angular Developer
-Addis Ababa | September 2022–July 2025
-
-- Began working at Perago while studying software engineering at Arba Minch University.
 - Contributed bug fixes and features to an electronic procurement platform serving more than three African countries.
-- Worked with Angular and NestJS; used NgRx with a facade layer between application state and the UI.
-- Collaborated with the development team using Docker, Git, and GitLab workflows.
-- Responded to issues reported by end users and client stakeholders.
+- Developed with Angular and NestJS, using NgRx and a facade layer to mediate between application state and the UI.
+- Worked with a collaborative development team using Docker, Git, GitLab, and Azure DevOps workflows.
+- Responded to issues reported by end users and client stakeholders while studying Software Engineering at Arba Minch University.
 
-## Featured projects
+## Selected Projects
 
-1. **Timo School Platform** — Multi-tenant school web and mobile applications. Angular, React Native, Spring Boot, PostgreSQL. Published Timo mobile app: 300+ installs in under three months.
-2. **Bunocart Telegram Marketplace** — Telegram bot based marketplace with an Angular web application and Spring Boot service.
-3. **Kemeqisbet Payment Verification** — Receipt submission, OCR, and verification workflows using React Native and Spring Boot.
-4. **Desalegn Cement Factory Inventory and Employee Management** — Stock, attendance, and working-hours-based salary workflows. Angular, Spring Boot, PostgreSQL, Docker.
+- **Timo School Platform** — Multi-tenant school management platform with Angular web and React Native mobile applications backed by Spring Boot and PostgreSQL. Published the mobile app through a personal Google Play Console account; it reached 300+ installs in under three months (user-reported).
+- **Kule Family Networking** — React Native application with a Node.js, Express.js, and PostgreSQL backend; worked on family feeds, messaging, and calling features.
+- **Bunocart Telegram Marketplace** — Telegram-based marketplace with an Angular web app and Spring Boot service.
+- **Desalegn Cement Factory Inventory and Employee Management** — Angular and Spring Boot system covering inventory, attendance, and working-hours-based salary workflows.
+- **Kemeqisbet Payment Verification** — React Native and Spring Boot workflows for receipt submission, OCR, and verification results.
 
-## Additional projects
+- **UZD Cars (2022)** — Cars web application built with PHP, HTML, and CSS.
+- **Hodiye Shop (2021)** — Kotlin food-ordering application with a Spring Boot backend.
 
-- **Kule Family Networking** — React Native, Node.js, Express.js, PostgreSQL; family feeds, messaging, and calling work.
-- **UZD Cars (2022)** — Cars web application using PHP, plain HTML, and CSS.
-- **Hodiye Shop (2021)** — Kotlin food ordering application with a Spring Boot backend.
+## Technical Skills
 
-## Skills
-
-- Backend: Node.js, Express.js, NestJS
-- Web: React, Angular, JavaScript, TypeScript; Next.js
-- State and architecture: Redux, Redux Toolkit, NgRx, facade pattern
-- Mobile: React Native, Expo; Kotlin as supporting experience
-- Tools and delivery: Docker, Git, GitHub, GitLab, Linux fundamentals, Google Play Console
-- Supporting backend: Java, Spring Boot
-- Data: PostgreSQL, MySQL; Firebase, Supabase, Neon
-- Testing: Playwright
-- Spoken languages: English, Amharic
+- **Backend:** Node.js, Express.js, NestJS; Java and Spring Boot; Kotlin
+- **Frontend:** React, Angular, Next.js, JavaScript, TypeScript, HTML, CSS
+- **State and architecture:** Redux, Redux Toolkit, NgRx, facade pattern
+- **Mobile:** React Native, Expo
+- **Data:** PostgreSQL, MySQL, Firebase, Supabase, Neon
+- **Tools and delivery:** Docker, Git, GitHub, GitLab, Azure DevOps, Playwright; Linux fundamentals
+- **Languages:** Amharic, English
 
 ## Education
 
-Arba Minch University — BSc in Software Engineering, June 2024. CGPA: 3.94.
+**Bachelor of Science in Software Engineering** · Arba Minch University
+
+Graduated June 2024 · CGPA: 3.94

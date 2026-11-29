@@ -6,10 +6,8 @@ experience:
   end: Present
   employment_type: Full-time, permanent
   responsibilities:
-  - Contributed to and managed more than three transport and logistics applications using React, Redux,
-    and Express.js.
-  - Maintained and redesigned transportation workflows across operations, dispatch, finance, documents,
-    and reporting.
+  - Contributed to and managed more than three transport and logistics applications using React, Redux, and Express.js.
+  - Maintained and redesigned transportation workflows across operations, dispatch, finance, documents, and reporting.
   - Contributed to Garri Asset Management, an asset management application built with Next.js.
   achievements:
   - Supported delivery and maintenance across more than three logistics applications.
@@ -26,8 +24,7 @@ experience:
   - GitHub
   previous_profile_name: Garri Logistics
   claim_boundary: Managed applications; do not infer a people-management title, team size, or sole ownership.
-  evidence_source: User report and clarifications, 2026-11-16; existing profile retained for dates and
-    formal titles.
+  evidence_source: User report and clarifications, 2026-11-16; existing profile retained for dates and formal titles.
 - company: Perago Information Systems
   title: Angular Developer
   location: Addis Ababa
@@ -36,8 +33,8 @@ experience:
   employment_type: Full-time, permanent
   education_overlap: Began working at Perago while studying software engineering at Arba Minch University.
   responsibilities:
-  - Contributed bug fixes and features to an electronic procurement system serving more than three countries
-    in Africa.
+  - Contributed bug fixes and features to an electronic procurement system serving more than three countries in
+    Africa.
   - Worked with Angular and NestJS in a collaborative development team.
   - Used NgRx state management with a facade layer mediating between application state and the UI.
   - Developed practical experience with Docker, GitLab, and collaborative delivery workflows.
@@ -55,7 +52,8 @@ experience:
   - GitLab
   - Azure DevOps
   - Ant Design
-  claim_boundary: Country footprint describes the platform; do not imply personally deploying it in every
-    country.
-  evidence_source: User report and clarifications, 2026-11-16; dates and university overlap corrected by
-    the user on 2026-11-24. Formal title retained from the existing profile.
+  claim_boundary: Country footprint describes the platform; do not imply personally deploying it in every country.
+  evidence_source: User report and clarifications, 2026-11-16; dates and university overlap corrected by the user
+    on 2026-11-24. Formal title retained from the existing profile; User reaffirmed the three-year Perago tenure
+    presentation on 2026-11-28.
+  duration_display: 3 years (rounded; September 2022–July 2025)
