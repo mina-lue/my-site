@@ -37,6 +37,7 @@ A URL is a reference, not automatic access: an agent needs GitHub/browsing acces
 | [preferences.yaml](preferences.yaml) | Public targeting and writing preferences |
 | [profile.bundle.json](profile.bundle.json) | Combined public export for agents and other tools |
 | [master_resume.md](master_resume.md) | Base resume to tailor |
+| [master_resume.pdf](master_resume.pdf) | Printable PDF of the general CV |
 | [TASKS.md](TASKS.md) | Pending portfolio work and evidence gaps |
 | [projects/](projects/) | Seven project briefs |
 | [plans/](plans/) | Node.js practical review and inventory refresh |
