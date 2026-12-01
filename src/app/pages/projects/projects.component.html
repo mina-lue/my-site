@@ -1,6 +1,7 @@
 <div class="section-shell fade-up">
   <button type="button" class="back-link" (click)="goBack()" *ngIf="!previewMode">&#8592; Back</button>
-  <h2 class="section-title">Portfolio</h2>
+  <h2 class="section-title" *ngIf="previewMode">Portfolio</h2>
+  <h1 class="section-title" *ngIf="!previewMode">Full-Stack Projects</h1>
 
   <div class="filters-wrap glass-card" *ngIf="!previewMode">
     <div class="filter-group">
