@@ -7,10 +7,16 @@
       "**/.*",
       "**/node_modules/**"
     ],
-    "rewrites": [
+    "redirects": [
       {
-        "source": "**",
-        "destination": "/index.html"
+        "source": "/portfolio/kello-school-platform",
+        "destination": "/portfolio/timo-school-platform/",
+        "type": 301
+      },
+      {
+        "source": "/portfolio/kello-school-platform/",
+        "destination": "/portfolio/timo-school-platform/",
+        "type": 301
       }
     ]
   }

@@ -1,10 +1,11 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, OnInit } from '@angular/core';
 import { ProjectCardComponent } from "../../components/project-card/project-card.component"
 import { CommonModule } from '@angular/common';
 import { Project, ProjectCategory } from '../../model/Project';
 import { PORTFOLIO_ITEMS } from '../../data/portfolio-items';
 import { Router, RouterLink } from '@angular/router';
 import { Location } from '@angular/common';
+import { SeoService } from '../../services/seo.service';
 
 type PortfolioCategoryFilter = 'all' | ProjectCategory;
 
@@ -14,7 +15,7 @@ type PortfolioCategoryFilter = 'all' | ProjectCategory;
   templateUrl: './projects.component.html',
   styleUrl: './projects.component.scss'
 })
-export class ProjectsComponent {
+export class ProjectsComponent implements OnInit {
   @Input() previewMode = false;
 
   readonly projects: Project[] = PORTFOLIO_ITEMS;
@@ -30,8 +31,19 @@ export class ProjectsComponent {
 
   constructor(
     private readonly location: Location,
-    private readonly router: Router
+    private readonly router: Router,
+    private readonly seo: SeoService
   ) {}
+
+  ngOnInit(): void {
+    if (!this.previewMode) {
+      this.seo.setPage({
+        title: 'Full-Stack Projects | Minalu Mesele Mengesha',
+        description: 'Explore Minalu Mesele Mengesha’s web and mobile projects across education, logistics, commerce, inventory, and receipt verification.',
+        path: '/portfolio/'
+      });
+    }
+  }
 
   get technologyFilters(): string[] {
     const values = new Set<string>();
