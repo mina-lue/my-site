@@ -1,11 +1,11 @@
-# Kello Project Integration Plan
+# Timo Project Integration Plan
 
 Prepared: 2026-04-06
-Scope: Add `../../kello` as a flagship project in this portfolio and present it as a high-value case study.
+Scope: Add `../../timo` as a flagship project in this portfolio and present it as a high-value case study.
 
 ## 1. Positioning
 
-- Replace the generic "School System" portfolio item with "Kello School Platform".
+- Replace the generic "School System" portfolio item with "Timo School Platform".
 - Present it as a production-grade, multi-tenant, role-based school operations platform.
 - Keep the card concise and move strategic depth to the details page.
 
@@ -29,7 +29,7 @@ Target files:
 - `src/app/components/project-card/project-card.component.scss`
 
 Plan:
-- Add a "Flagship" badge for Kello only.
+- Add a "Flagship" badge for Timo only.
 - Add proof chips (example: `Multi-tenant`, `5 Roles`, `Web + Mobile`).
 - Keep card density controlled so it remains scannable.
 
@@ -46,7 +46,7 @@ Goal: show technical decision-making, delivery maturity, and product understandi
 
 ## 5. Proof Assets
 
-- Capture 4-6 screenshots from actual Kello web/mobile flows.
+- Capture 4-6 screenshots from actual Timo web/mobile flows.
 - Save assets under `public/` in this repo.
 - Wire at least one as `imageUrl` and use additional images in details presentation.
 
@@ -63,7 +63,7 @@ Target files:
 - (optional) project list rendering logic if ordering needs explicit control
 
 Plan:
-- Place Kello first so it appears in home preview.
+- Place Timo first so it appears in home preview.
 - Keep category as `commercial`.
 - Ensure discoverable technology tags (Spring Boot, React Native, PostgreSQL, RBAC, OAuth2).
 
@@ -74,7 +74,7 @@ Plan:
 
 ## 8. Implementation Order
 
-1. Update content model and Kello entry in `portfolio-items.ts`.
+1. Update content model and Timo entry in `portfolio-items.ts`.
 2. Add flagship treatment in project card UI.
 3. Add case-study sections in details page UI.
 4. Add screenshots and connect media.
@@ -82,7 +82,7 @@ Plan:
 
 ## 9. Acceptance Criteria
 
-- Kello is visible in Projects preview and full portfolio list.
+- Timo is visible in Projects preview and full portfolio list.
 - Card communicates clear value in under 10 seconds.
 - Details page demonstrates architecture, workflow, and impact.
 - At least 4 real project visuals are present.
