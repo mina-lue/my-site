@@ -65,6 +65,11 @@ export class MyServicesComponent {
     return `mailto:${this.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   }
 
+  get requestGmailLink(): string {
+    const subject = `Service Request: ${this.request.service}`;
+    return `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(this.email)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(this.requestMessage)}`;
+  }
+
   get requestWhatsappLink(): string {
     return `https://wa.me/${this.whatsappNumber}?text=${encodeURIComponent(this.requestMessage)}`;
   }
