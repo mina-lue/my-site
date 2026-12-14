@@ -16,7 +16,7 @@
     </button>
     <h3>Service Request Form</h3>
     <p>
-      Fill this form and submit. It opens a prefilled request in email, WhatsApp, or Telegram sent to
+      Fill this form, choose a contact method, and send the prefilled request to
       <strong>minaluemesele&#64;gmail.com</strong>.
     </p>
 
@@ -65,7 +65,8 @@
     </label>
 
     <div class="form-actions">
-      <a class="service-request-btn" [href]="requestMailtoLink">Send by Email</a>
+      <a class="service-request-btn" [href]="requestGmailLink" target="_blank" rel="noopener noreferrer">Open in Gmail</a>
+      <a class="service-request-btn" [href]="requestMailtoLink">Open in email app</a>
       <a class="service-request-btn social-btn whatsapp-btn" [href]="requestWhatsappLink" target="_blank" rel="noopener noreferrer">Send via WhatsApp</a>
       <a class="service-request-btn social-btn telegram-btn" [href]="requestTelegramLink" target="_blank" rel="noopener noreferrer">Send via Telegram</a>
     </div>

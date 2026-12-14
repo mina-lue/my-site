@@ -63,6 +63,8 @@ class ProfileTests(unittest.TestCase):
     def test_export_drift_and_first_export(self):
         root = self.work / 'profile'
         shutil.copytree(ROOT, root, ignore=shutil.ignore_patterns('private.yaml', '__pycache__'))
+        # README links to the portable skill beside career-profile in the repository.
+        shutil.copytree(ROOT.parent / '.agents', self.work / '.agents')
         (root / 'profile.bundle.json').unlink()
         command = [sys.executable, str(root / 'scripts/profile.py')]
         first = subprocess.run(command + ['export'], capture_output=True, text=True)
