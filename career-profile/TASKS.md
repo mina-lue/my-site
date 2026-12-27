@@ -44,7 +44,7 @@ Updated 2026-11-28. This is the portable record of pending work. User-supplied f
 - [ ] UZD Cars source location, delivered features and ownership.
 - [ ] Hodiye Shop source location and demo/screenshots.
 - [ ] Bunocart demo/bot link, delivered workflows and measured outcomes.
-- [ ] Kemeqisbet demo/listing and measured verification outcomes.
+- [ ] Qisb demo/listing and measured verification outcomes.
 - [ ] Kule demo and confirmation of delivered features, especially calling.
 - [ ] Inventory before/after screenshots and validated walkthrough.
 - [ ] LinkedIn URL, certifications or other verified achievements if useful.

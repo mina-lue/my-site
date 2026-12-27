@@ -32,7 +32,7 @@ Full-stack developer focused on Node.js backend development with Express.js and 
 - **Kule Family Networking** — React Native application with a Node.js, Express.js, and PostgreSQL backend; worked on family feeds, messaging, and calling features.
 - **Bunocart Telegram Marketplace** — Telegram-based marketplace with an Angular web app and Spring Boot service.
 - **Desalegn Cement Factory Inventory and Employee Management** — Angular and Spring Boot system covering inventory, attendance, and working-hours-based salary workflows.
-- **Kemeqisbet Payment Verification** — React Native and Spring Boot workflows for receipt submission, OCR, and verification results.
+- **Qisb Payment Verification** — React Native and Spring Boot workflows for receipt submission, OCR, and verification results.
 
 - **UZD Cars (2022)** — Cars web application built with PHP, HTML, and CSS.
 - **Hodiye Shop (2021)** — Kotlin food-ordering application with a Spring Boot backend.

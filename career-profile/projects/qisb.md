@@ -1,4 +1,4 @@
-# Kemeqisbet Payment Verification
+# Qisb Payment Verification
 
 Portfolio role: flagship. Ownership: Full stack developer.
 
@@ -9,7 +9,7 @@ Portfolio role: flagship. Ownership: Full stack developer.
 
 **Stack:** React Native, Expo, Java, Spring Boot, OCR, Verify.ET integration
 
-**Source:** Qisbet (optional source checkout outside this repository)
+**Source:** Qisb (optional source checkout outside this repository)
 
 ## Outcomes
 

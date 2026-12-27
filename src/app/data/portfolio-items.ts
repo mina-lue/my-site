@@ -47,13 +47,13 @@ export const PORTFOLIO_ITEMS: Project[] = [
   },
   {
     slug: 'kemeqisbet-receipt-verification',
-    title: 'Kemeqisbet Payment Receipt Verification',
+    title: 'Qisb Payment Receipt Verification',
     category: 'commercial',
     isFlagship: true,
     year: 2026,
     description: 'A React Native app for submitting payment receipts and reviewing verification results.',
-    imageUrl: 'portfolio-media/kemeqisbet-cover.png',
-    overview: 'Kemeqisbet uses OCR to read submitted receipts and connects a React Native mobile app to a Spring Boot verification API.',
+    imageUrl: 'portfolio-media/qisb-cover.png',
+    overview: 'Qisb uses OCR to read submitted receipts and connects a React Native mobile app to a Spring Boot verification API.',
     technologies: ['React Native', 'Spring Boot', 'OCR', 'Expo', 'Java'],
     highlights: ['Receipt submission and OCR', 'Verification results through a Verify.ET integration'],
     roleOwnership: ['Developed the mobile app and API for receipt verification workflows.']

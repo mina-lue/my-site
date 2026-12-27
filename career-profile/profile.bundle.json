@@ -209,7 +209,7 @@
       },
       {
         "id": "kemeqisbet",
-        "name": "Kemeqisbet Payment Verification",
+        "name": "Qisb Payment Verification",
         "tier": "flagship",
         "built": "2026",
         "client_or_domain": "Receipt verification",
@@ -235,9 +235,9 @@
         ],
         "claim_boundary": "Receipt verification only; do not claim commissioned payment processing, settlement, refunds, or reconciliation.",
         "display_order": 3,
-        "case_study": "projects/kemeqisbet.md",
+        "case_study": "projects/qisb.md",
         "link": "",
-        "workspace_path": "Qisbet"
+        "workspace_path": "Qisb"
       },
       {
         "id": "desalegn-inventory",
